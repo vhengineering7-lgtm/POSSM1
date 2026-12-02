@@ -1,0 +1,7 @@
+# Runtime & private company data
+data/
+app-profile/
+Reports/
+*.tmp
+*.log
+.runtime-url
